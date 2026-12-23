@@ -1,0 +1,23 @@
+{
+  "name": "playwright-test-verifier",
+  "description": "Checks whether Playwright + pytest E2E tests actually catch bugs. Breaks the app inside the browser and finds false-green, weak, flaky and order-dependent tests.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Miros",
+    "url": "https://github.com/mirosgit"
+  },
+  "homepage": "https://github.com/mirosgit/playwright-test-verifier",
+  "repository": "https://github.com/mirosgit/playwright-test-verifier",
+  "license": "MIT",
+  "keywords": [
+    "playwright",
+    "pytest",
+    "e2e",
+    "testing",
+    "qa",
+    "flaky-tests",
+    "false-positive-tests",
+    "mutation-testing",
+    "test-quality"
+  ]
+}

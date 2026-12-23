@@ -1,0 +1,18 @@
+{
+  "test_good_create_user": "RELIABLE",
+  "test_good_list_plain_assert": "RELIABLE",
+  "test_good_empty_name": "RELIABLE",
+  "test_bad_no_check": "FALSE_GREEN",
+  "test_bad_checks_only_heading": "FALSE_GREEN",
+  "test_bad_swallowed": "FALSE_GREEN",
+  "test_bad_expect_without_matcher": "FALSE_GREEN",
+  "test_bad_visible_not_called": "FALSE_GREEN",
+  "test_bad_server_error_unnoticed": "FALSE_GREEN",
+  "test_bad_email_unchecked": "WEAK",
+  "test_bad_page_without_data": "WEAK",
+  "test_bad_flaky": "FLAKY",
+  "test_bad_depends_1": "RELIABLE",
+  "test_bad_depends_2": "DEPENDENT",
+  "test_bad_broken": "FAILING",
+  "test_skipped": "SKIPPED"
+}
